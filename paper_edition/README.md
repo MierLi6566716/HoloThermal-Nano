@@ -11,3 +11,5 @@
     15 second slices, each epoch tries one arm and starts back on four cores
 ### Arm /bandit:
     Arm is a set of four tuples, bandit picks an arm each epoch: usually the best so far, sometimes a random one (epsilon = 25%).
+
+* Some of these I wrote a long long time ago, so I don't quite remember what exactly I did. I will go through them a bit more. 
